@@ -402,5 +402,136 @@ body {
   display: inline-flex;
 }
 
+/* === FOOTER === */
+.footer-LLOVAL {
+  background: var(--carbon);
+  color: var(--topo);
+  padding: 2rem 0 1rem;
+  margin-top: 4rem;
+}
+
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3rem 0 2rem;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(122, 79, 217, 0.1);
+}
+
+
+.footer-logo img {
+  max-width: 250px;
+  filter: drop-shadow(0 0 3px rgba(122, 79, 217, 0.1));
+}
+
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+
+.footer-col h4 {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--arena);
+  margin-bottom: 0.7rem;
+  text-transform: uppercase;
+}
+
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.footer-col li {
+  margin-bottom: 0.3rem;
+}
+
+
+.footer-col a {
+  color: var(--marfil);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+
+.footer-col a:hover {
+  color: var(--orange-light);
+}
+
+
+.footer-social {
+  padding: 1.5rem 0;
+  background: var(--marfil);
+}
+
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+
+.social-icons a {
+  color: var(--violet);
+  border: 1.5px solid var(--carbon);
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+
+.social-icons a:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+  background: rgba(255, 62, 3, 0.1);
+  transform: scale(1.05);
+}
+
+
+.footer-bottom {
+  border-top: 1px solid rgba(122, 79, 217, 0.1);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.85rem;
+  color: var(--marfil);
+  background: var(--carbon);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-grid {
+    flex-direction:column;
+    text-align:center;
+    align-items:center;
+  }
+}
+
+
+
+
+  .footer-links {
+    align-items:center;
+    gap:1.5rem;
+  }
+  
+  .footer-col h4 {
+    margin-bottom:0.3rem;
+  }
 
 
