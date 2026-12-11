@@ -52,11 +52,23 @@
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
 
+    <!--Ícono carrrito de compras-->
+    <div class="header-carry">
+
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+
+
+
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+    </div>
     </div>
   </header>
 
@@ -168,24 +180,27 @@
  <!-- Sección para seleccionar productos-->
 <div class="category-bar" role="tablist" aria-label="Categorías de productos">
         <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
-          <i class="fi fi-sr-border-all" aria-hidden="true"></i> Todos
+          <i class="fa-solid fa-border-all" aria-hidden="true"></i> Todos
         </button>
 
         <button class="category-pill" type="button" data-category="Diseño y creatividad" role="tab" aria-selected="false">
-          <i class="fa-solid fa-burger" aria-hidden="true"></i> Diseño y creatividad
+          <i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> Diseño y creatividad
         </button>
 
         <button class="category-pill" type="button" data-category="Produccion y montaje" role="tab" aria-selected="false">
-          <i class="fa-solid fa-hotdog" aria-hidden="true"></i> Producción y montaje
+          <i class="fa-solid fa-helmet-safety" aria-hidden="true"></i> Producción y montaje
         </button>
 
         <button class="category-pill" type="button" data-category="extras" role="tab" aria-selected="false">
-          <i class="fa-solid fa-bowl-food" aria-hidden="true"></i> Eventos &amp; Extras
+          <i class="fa-solid fa-briefcase" aria-hidden="true"></i> Eventos &amp; Extras
         </button>
 
       </div>
 
    <!-- Sección para el carrito de compras-->
+<div class="LLOVAL-grid" id="LLOVAL-grid"></div> 
+
+
 
   <!-- Sección para las promociones, ofertas o noticias-->
 <section id="contacto" class="newsletter">
@@ -203,6 +218,38 @@
     </section>
 
 </main>
+
+<!--========================IMPORTANTE: CARRO DE COMPRAS ======================-->
+<div class="cart-LLOVAL" id="cart-LLOVAL" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-LLOVAL-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-LLOVAL-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-LLOVAL-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
+
 
 <!--========================SECCION DEL FOOTER======================-->
 <footer class="footer-LLOVAL">
