@@ -345,7 +345,7 @@ function renderizarProductos(categoria) {
   gridProductos.innerHTML = productosFiltrados
     .map((producto) => {
       // Usa la imagen personalizada de tu carpeta o una por defecto si aún no la asignas
-      const rutaImagen = producto.img || "img/LOGO.png";
+      const rutaImagen = producto.img || "img/logo.png";
 
 
       return `
