@@ -539,7 +539,7 @@ if (cartCheckout) {
       alert("Tu carrito está vacío. Agrega al menos un producto.");
       return;
     }
-    alert(`¡Gracias por tu pedido en La Toña! Total a pagar: ${cartTotal.textContent}`);
+    alert(`¡Gracias por tu pedido en LLOVAL! Total a pagar: ${cartTotal.textContent}`);
     carrito = [];
     actualizarCarritoUI();
     cerrarCarrito();
